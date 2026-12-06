@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "latest": {
+  "version": "2026.12.6.1",
+  "url": "https://github.com/ja9230/poe2-nexus/releases/download/v2026.12.6.1/PoE2-Nexus-2026.12.6.1.zip",
+  "sha256": "4ea5c3b9845c1eb30c043bc670e223ae832f716387921fcd2544b0b0a2739e42",
+  "bytes": 20809507,
+  "notes": {
+   "zh": "",
+   "en": ""
+  }
+ },
+ "market": {
+  "realm": "poe2",
+  "league": "Forbidden Rites",
+  "patch": "0.5.5h",
+  "league_launch_at": "2026-09-04T20:00:00Z",
+  "categories": [
+   "Currency"
+  ],
+  "enabled": true
+ }
+}
