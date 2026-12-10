@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "latest": {
-  "version": "2026.12.7.1",
-  "url": "https://github.com/ja9230/poe2-nexus/releases/download/v2026.12.7.1/PoE2-Nexus-2026.12.7.1.zip",
-  "sha256": "fa3ccb8b2a3545c6252b88181633f05c6c83cb9b8fdd34f501a9864dec5c3503",
-  "bytes": 21110615,
+  "version": "2026.12.10.2",
+  "url": "https://github.com/ja9230/poe2-nexus/releases/download/v2026.12.10.2/PoE2-Nexus-2026.12.10.2.zip",
+  "sha256": "8ebd81fd57f874c2bccccbe02b9675428fbbf413f563a1aa6e27b63379ff9dec",
+  "bytes": 21402458,
   "notes": {
-   "zh": "新功能：1.0.0 patch notes（國服公告，繁體同英文版）；支援更多 AI 程式（ChatGPT 電腦版、Gemini CLI、Antigravity、Grok Build 等）；Dashboard 第一格「問任何 AI」；新增「而家熱門昇華」；修正用名搵唔到價錢。",
-   "en": "New: 1.0.0 patch notes (China release notes, Traditional Chinese and English); more AI apps (ChatGPT desktop, Gemini CLI, Antigravity, Grok Build and more); 'Ask any AI' first on the Dashboard; popular ascendancies; fixed price search by item name."
+   "zh": "新功能：Dashboard 開住嗰陣每 15 分鐘更新價錢；一打開就見到最貴 5 樣（Divine），同 24 小時前同上次（約 15 分鐘前）比升跌幾多；GGG 官方 1.0.0 patch notes（搜尋排先）；0.5.5 機制答案如果 1.0 改咗會標「1.0 已改，待更新」。",
+   "en": "New: prices refresh every 15 minutes while the Dashboard is open; the top 5 most expensive items (in Divine) show when you open it, with the change against 24 hours ago and the last check (about 15 minutes ago); GGG's official 1.0.0 patch notes (listed first in search); 0.5.5 mechanics answers changed by 1.0 are marked."
   }
  },
  "market": {
