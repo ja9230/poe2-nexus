@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "latest": {
-  "version": "2026.12.6.1",
-  "url": "https://github.com/ja9230/poe2-nexus/releases/download/v2026.12.6.1/PoE2-Nexus-2026.12.6.1.zip",
-  "sha256": "4ea5c3b9845c1eb30c043bc670e223ae832f716387921fcd2544b0b0a2739e42",
-  "bytes": 20809507,
+  "version": "2026.12.7.1",
+  "url": "https://github.com/ja9230/poe2-nexus/releases/download/v2026.12.7.1/PoE2-Nexus-2026.12.7.1.zip",
+  "sha256": "fa3ccb8b2a3545c6252b88181633f05c6c83cb9b8fdd34f501a9864dec5c3503",
+  "bytes": 21110615,
   "notes": {
-   "zh": "",
-   "en": ""
+   "zh": "新功能：1.0.0 patch notes（國服公告，繁體同英文版）；支援更多 AI 程式（ChatGPT 電腦版、Gemini CLI、Antigravity、Grok Build 等）；Dashboard 第一格「問任何 AI」；新增「而家熱門昇華」；修正用名搵唔到價錢。",
+   "en": "New: 1.0.0 patch notes (China release notes, Traditional Chinese and English); more AI apps (ChatGPT desktop, Gemini CLI, Antigravity, Grok Build and more); 'Ask any AI' first on the Dashboard; popular ascendancies; fixed price search by item name."
   }
  },
  "market": {

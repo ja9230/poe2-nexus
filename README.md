@@ -1,18 +1,23 @@
 # PoE2 Nexus
 
-Path of Exile 2 工具箱：喺 Claude Desktop 用中文或英文問，Nexus 幫你查價錢、機制、寶石、底材，睇 build 同計洗裝機率。
-A Path of Exile 2 toolbox for Claude Desktop: ask in Chinese or English about prices, mechanics, gems and base items, check builds, and work out crafting odds.
+Path of Exile 2 工具箱：喺 AI 聊天程式用中文或英文問，Nexus 幫你查價錢、機制、寶石、底材，睇 build、計洗裝機率，同埋睇而家邊個昇華最熱門。
+A Path of Exile 2 toolbox for AI chat apps: ask in Chinese or English about prices, mechanics, gems and base items, check builds, work out crafting odds, and see which ascendancies are popular right now.
+
+| AI | 點用 / How |
+|---|---|
+| Claude Desktop, ChatGPT desktop / Codex, Claude Code, Cursor, VS Code, Gemini CLI, Antigravity, Grok Build, LM Studio | 安裝時自動接駁，直接問 / connected by the installer, just ask |
+| Gemini, Grok, ChatGPT web, any other AI | Dashboard「複製畀 AI」掣，貼去對話框 / Dashboard "Copy for AI" button, paste into the chat |
 
 ## 安裝 / Install
 
-1. 先裝 Claude Desktop 同 Path of Building Community (PoE2)。
-   Install Claude Desktop and Path of Building Community (PoE2) first.
+1. 先裝 Path of Building Community (PoE2)，同一個 AI 程式（建議 Claude Desktop，免費版都得）。
+   Install Path of Building Community (PoE2) and an AI app (Claude Desktop recommended; the free plan works).
 2. 喺右邊 **Releases** 下載最新 `PoE2-Nexus-<版本>.zip`，然後解壓。
    Download the latest `PoE2-Nexus-<version>.zip` from **Releases** and unzip it.
 3. Double-click `安裝 Install.cmd`，跟住畫面做。
    Double-click `安裝 Install.cmd` and follow the prompts.
-4. 完全關閉 Claude Desktop 再開，然後問：「用 poe2-nexus 查 Divine Orb 幾錢」。
-   Fully quit and reopen Claude Desktop, then ask: "Use poe2-nexus: how much is a Divine Orb?"
+4. 完全關閉 AI 程式再開，然後問：「用 poe2-nexus 查 Divine Orb 幾錢」。
+   Fully quit and reopen the AI app, then ask: "Use poe2-nexus: how much is a Divine Orb?"
 
 詳細說明喺 zip 入面嘅 `Guide.html`，或者喺開始選單揀「PoE2 Nexus - Guide」。
 The full guide is `Guide.html` in the zip, or Start menu → "PoE2 Nexus - Guide".
