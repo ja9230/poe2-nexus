@@ -1,13 +1,13 @@
 {
  "schema": 1,
  "latest": {
-  "version": "2026.12.10.2",
-  "url": "https://github.com/ja9230/poe2-nexus/releases/download/v2026.12.10.2/PoE2-Nexus-2026.12.10.2.zip",
-  "sha256": "8ebd81fd57f874c2bccccbe02b9675428fbbf413f563a1aa6e27b63379ff9dec",
-  "bytes": 21402458,
+  "version": "2026.12.12.1",
+  "url": "https://github.com/ja9230/poe2-nexus/releases/download/v2026.12.12.1/PoE2-Nexus-2026.12.12.1.zip",
+  "sha256": "1b021bb622dee81796170062219d3d58640c87fe97ff0805459c14af0bcf62c6",
+  "bytes": 21403122,
   "notes": {
-   "zh": "新功能：Dashboard 開住嗰陣每 15 分鐘更新價錢；一打開就見到最貴 5 樣（Divine），同 24 小時前同上次（約 15 分鐘前）比升跌幾多；GGG 官方 1.0.0 patch notes（搜尋排先）；0.5.5 機制答案如果 1.0 改咗會標「1.0 已改，待更新」。",
-   "en": "New: prices refresh every 15 minutes while the Dashboard is open; the top 5 most expensive items (in Divine) show when you open it, with the change against 24 hours ago and the last check (about 15 minutes ago); GGG's official 1.0.0 patch notes (listed first in search); 0.5.5 mechanics answers changed by 1.0 are marked."
+   "zh": "PoB2 更新到 v0.25.0：計 build 而家要用 PoB2 v0.25.0（開 PoB2 撳「Update Ready」更新）。修正讀 1.0 新符文資料。1.0 天賦樹（1_0）暫時未支援昇華同範圍珠寶工具，請用 0_5 或之前。",
+   "en": "PoB2 v0.25.0: build calculations now need PoB2 v0.25.0 (open PoB2 and click \"Update Ready\"). Reads the new 1.0 rune data. The 1.0 tree (1_0) is not yet supported by the ascendancy and radius jewel tools; use 0_5 or earlier."
   }
  },
  "market": {

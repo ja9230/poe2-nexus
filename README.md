@@ -12,6 +12,8 @@ A Path of Exile 2 toolbox for AI chat apps: ask in Chinese or English about pric
 
 1. 先裝 Path of Building Community (PoE2)，同一個 AI 程式（建議 Claude Desktop，免費版都得）。
    Install Path of Building Community (PoE2) and an AI app (Claude Desktop recommended; the free plan works).
+   PoB2 要更新到 v0.25.0，計 build 先用得。
+   PoB2 must be v0.25.0 for build calculations.
 2. 喺右邊 **Releases** 下載最新 `PoE2-Nexus-<版本>.zip`，然後解壓。
    Download the latest `PoE2-Nexus-<version>.zip` from **Releases** and unzip it.
 3. Double-click `安裝 Install.cmd`，跟住畫面做。
